@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "photo": "https://via.placeholder.com/200",
+      "price": 50000,
+      "units": "pcs"
+    },
+    {
+      "id": 2,
+      "name": "Mobile",
+      "photo": "https://via.placeholder.com/200",
+      "price": 20000,
+      "units": "pcs"
+    }
+  ]
+}
